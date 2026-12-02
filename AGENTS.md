@@ -25,6 +25,11 @@ Only the user changes a Hard rule, by editing this file.
 
 # Working style
 
+## Skills and plugins
+
+- Use the Hallmark skill only if the user explicitly requests it.
+- Use the Impeccable plugin only if the user explicitly requests it.
+
 ## Accuracy and judgment
 
 - Prioritize truth. Either the user or the assistant can be wrong.
